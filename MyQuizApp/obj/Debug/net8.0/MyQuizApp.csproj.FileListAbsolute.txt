@@ -1,0 +1,14 @@
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.AssemblyInfoInputs.cache
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.AssemblyInfo.cs
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.csproj.CoreCompileInputs.cache
+D:\development\C#\MyQuizApp\MyQuizApp\bin\Debug\net8.0\MyQuizApp.exe
+D:\development\C#\MyQuizApp\MyQuizApp\bin\Debug\net8.0\MyQuizApp.deps.json
+D:\development\C#\MyQuizApp\MyQuizApp\bin\Debug\net8.0\MyQuizApp.runtimeconfig.json
+D:\development\C#\MyQuizApp\MyQuizApp\bin\Debug\net8.0\MyQuizApp.dll
+D:\development\C#\MyQuizApp\MyQuizApp\bin\Debug\net8.0\MyQuizApp.pdb
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.dll
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\refint\MyQuizApp.dll
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.pdb
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\MyQuizApp.genruntimeconfig.cache
+D:\development\C#\MyQuizApp\MyQuizApp\obj\Debug\net8.0\ref\MyQuizApp.dll
